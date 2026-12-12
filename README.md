@@ -1,6 +1,6 @@
 # Crosswind
 
-Original Season 3 Armor controller for [battle.training](https://battle.training/), written for deterministic tactical play. The controller prioritizes objective capture, uses terrain-aware routing, coordinates focus fire, and avoids blocked firing lanes.
+Original Season 3 Armor controller for [battle.training](https://battle.training/), written for deterministic tactical play. The controller prioritizes objective capture, uses terrain-aware routing, coordinates focus fire, and avoids blocked firing lanes. It is the active controller for [anzceel-vanguard](https://battle.training/bots/anzceel-vanguard).
 
 ## Contents
 
