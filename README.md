@@ -10,9 +10,9 @@ Original Season 3 Armor controller for [battle.training](https://battle.training
 
 ## Verification and limits
 
-The saved paired evaluation tested the active v3 controller and an experimental v4 candidate against the same opponents, seeds, sides, and rules. On the 80 held-out games, v3 won 69 and v4 won 66; therefore v4 did not meet the improvement gate and was not uploaded. The 120 reported replay verifications cover those local test games; local simulations do not count toward the campaign's ranked-set requirement.
+The saved paired evaluation tested the active v3 controller and an experimental v4 candidate against the same opponents, seeds, sides, and rules. On the 80 held-out games, v3 won 69 and v4 won 66; therefore v4 did not meet the improvement gate and was not uploaded. The local report contains 120 replay-verified games for each controller (240 controller-runs total); local simulations do not count toward the campaign's ranked-set requirement.
 
-The official public API readback showed v3 active with no timeouts, exceptions, or idle ticks. At the last recorded live readback the bot had 17 ranked sets; it has not yet met the bounty requirement of 100 ranked sets. The campaign's live ladder response did not include a `house-starter` reference entry, so no claim that the rating exceeds house-starter is made here. Both acceptance checks must be verified from authoritative live data before requesting the bounty.
+The official public API readback on 2026-12-13 showed v3 active with rating 1027, 17 ranked sets (6 wins, 8 losses, 3 draws), and no timeouts, exceptions, or idle ticks. The authoritative `house-starter` bot endpoint reported the active `starter-3` rating as 862, so the bot currently clears the rating comparison (1027 > 862). It has not yet met the 100-ranked-set requirement; 83 more sets are needed. Re-check both figures from the live API at claim time.
 
 The local harness used the official SDK with the downloaded s3.0.1 rules object. This does not claim the SDK itself is a native s3.0.1 release or substitute for the arena's upload smoke test. No credits, billing, or paid entry were used. No ranked sets were fabricated or manipulated.
 
