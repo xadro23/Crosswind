@@ -1,0 +1,140 @@
+{
+  "rules_version": "s3.0.1",
+  "rules_hash": "9b40fd0b",
+  "seed_protocol": "baseline and candidate paired against identical opponents, seeds, and sides; separate tuning and held-out ranges",
+  "test_files": {
+    "baseline": "v3.js",
+    "candidate": "v4-candidate.js",
+    "test_harness": "candidate-test.mjs"
+  },
+  "source_sha256": {
+    "v3.js": "5a83cc11673e4aa0957e1eadf00f58616f3f9c4d688236499d0f64f29741d3d3",
+    "v4-candidate.js": "214b68ff56aa89326f9ef5fffa298dd470726079d3d88503d49bda7525afe631",
+    "candidate-test.mjs": "47e30605047b8ec585725e2e6a53fed5c514bc7bec00e659fcd0cd34ff68aff1"
+  },
+  "tuning": {
+    "baseline": {
+      "games": 40,
+      "wins": 18,
+      "losses": 22,
+      "draws": 0,
+      "verified_replays": 40,
+      "errors": 0,
+      "by_opponent": {
+        "brawler": {
+          "w": 3,
+          "l": 7,
+          "d": 0
+        },
+        "holder": {
+          "w": 3,
+          "l": 7,
+          "d": 0
+        },
+        "hunter": {
+          "w": 6,
+          "l": 4,
+          "d": 0
+        },
+        "random": {
+          "w": 6,
+          "l": 4,
+          "d": 0
+        }
+      }
+    },
+    "candidate": {
+      "games": 40,
+      "wins": 25,
+      "losses": 15,
+      "draws": 0,
+      "verified_replays": 40,
+      "errors": 0,
+      "by_opponent": {
+        "brawler": {
+          "w": 7,
+          "l": 3,
+          "d": 0
+        },
+        "holder": {
+          "w": 6,
+          "l": 4,
+          "d": 0
+        },
+        "hunter": {
+          "w": 5,
+          "l": 5,
+          "d": 0
+        },
+        "random": {
+          "w": 7,
+          "l": 3,
+          "d": 0
+        }
+      }
+    }
+  },
+  "heldout": {
+    "baseline": {
+      "games": 80,
+      "wins": 69,
+      "losses": 11,
+      "draws": 0,
+      "verified_replays": 80,
+      "errors": 0,
+      "by_opponent": {
+        "brawler": {
+          "w": 16,
+          "l": 4,
+          "d": 0
+        },
+        "holder": {
+          "w": 16,
+          "l": 4,
+          "d": 0
+        },
+        "hunter": {
+          "w": 18,
+          "l": 2,
+          "d": 0
+        },
+        "random": {
+          "w": 19,
+          "l": 1,
+          "d": 0
+        }
+      }
+    },
+    "candidate": {
+      "games": 80,
+      "wins": 66,
+      "losses": 14,
+      "draws": 0,
+      "verified_replays": 80,
+      "errors": 0,
+      "by_opponent": {
+        "brawler": {
+          "w": 15,
+          "l": 5,
+          "d": 0
+        },
+        "holder": {
+          "w": 17,
+          "l": 3,
+          "d": 0
+        },
+        "hunter": {
+          "w": 18,
+          "l": 2,
+          "d": 0
+        },
+        "random": {
+          "w": 16,
+          "l": 4,
+          "d": 0
+        }
+      }
+    }
+  },
+  "deployment": "not uploaded; validation did not meet improvement threshold"
+}
