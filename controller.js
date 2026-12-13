@@ -6,6 +6,7 @@ const HALF = 2048;
 
 let rules, map, side, fields, objectives, spawn, objectiveOrder;
 let width, height, total, lastUnits;
+let previousPosition = new Map(), stationaryTicks = new Map();
 
 function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
 function tileX(x) { return Math.floor(x / FP); }
@@ -203,6 +204,11 @@ globalThis.controller = {
     for (const u of o.units || []) {
       if (!u.alive) continue;
       const spec = rules.units[u.kind];
+      const pos = previousPosition.get(u.id);
+      const unchanged = pos && Math.hypot(u.x - pos.x, u.y - pos.y) < FP / 16;
+      const stuck = unchanged ? (stationaryTicks.get(u.id) || 0) + 1 : 0;
+      previousPosition.set(u.id, { x: u.x, y: u.y });
+      stationaryTicks.set(u.id, stuck);
       const target = commonTarget || visibleTarget(u, o.contacts);
       lastUnits = live;
       const oi = chooseObjective(o.objectives, u);
@@ -218,6 +224,10 @@ globalThis.controller = {
       }
       if (dist(u.x,u.y,ob.x,ob.y) < 2*FP) {
         order.throttle=0; order.steer=0;
+      }
+      if (stuck >= 12 && (stuck % 30) < 8 && o.canMove) {
+        order.throttle = -FP;
+        order.steer = ((u.id + stuck) & 1) ? FP : -FP;
       }
       weaponOrder(u, target, order, o.units);
       out.push(order);
