@@ -25,7 +25,7 @@ These are deterministic local simulations, not ranked games and not a promise of
 
 ## Official arena smoke test and ranked status
 
-The official upload smoke test accepted v4 under Season 3.0.1 on nature, city, and bridge maps. It reported zero failures, timeouts, or exceptions; maximum tick budget was 1 on each map, and city blocked-share was 9%. The official API readback marked v4 active, with a provisional rating of 1061 and zero ranked sets at the time of upload. No ranked result has yet been attributed to v4.
+The official upload smoke test accepted v4 under Season 3.0.1 on nature, city, and bridge maps. It reported zero failures, timeouts, or exceptions; maximum tick budget was 1 on each map, and city blocked-share was 9%. The official API readback first marked v4 active with provisional rating 1061 and zero ranked sets at upload. A fresh readback now shows v4 active at rating 1061 with 1 ranked set (0 wins, 0 losses, 1 draw), with zero timeouts, exceptions, or idle ticks.
 
 The prior v3 readback showed 37 ranked sets (15 wins, 15 losses, 7 draws), rating 1026. The active `house-starter` endpoint showed rating 863 at that checkpoint. The bounty requires at least 100 ranked sets and a rating above house-starter; v4 has not yet satisfied the set-count condition, and its rating comparison should be checked again after ranked play. Old-version results are not claimed as v4 results.
 
